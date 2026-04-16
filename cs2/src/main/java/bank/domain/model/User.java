@@ -1,4 +1,4 @@
-package  cs2;
+package  bank.domain.model;
 import java.time.LocalDate;
 import enum.EstatUser;
 import enum.RolSystem;
