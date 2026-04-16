@@ -1,7 +1,8 @@
 package  bank.domain.model;
 import java.time.LocalDate;
-import enum.EstatUser;
-import enum.RolSystem;
+
+import bank.domain.model.enums.EstatUser;
+import bank.domain.model.enums.RolSystem;
 
 public class User {
 private int iduser;
@@ -12,13 +13,13 @@ private String email;
 private String telephone;
 private LocalDate datebirth;
 private String direction;
-private Rolsystem rolsystem;
+private RolSystem rolsystem;
 private EstatUser  estatUser;
 private String password;
 
 //constructor
-    public user(int iduser, int idrelation, String fullname, String ididenfication, String email, String telephone,
-        LocalDate datebirth, String direction, Rolsystem rolsystem, EstatUser estatUser, String password) {
+    public User(int iduser, int idrelation, String fullname, String ididenfication, String email, String telephone,
+        LocalDate datebirth, String direction, RolSystem rolsystem, EstatUser estatUser, String password) {
     this.iduser = iduser;
     this.idrelation = idrelation;
     this.fullname = fullname;
@@ -59,11 +60,11 @@ public void changeEstatus(EstatUser newEstatus){
 }
 
 //role
-public void changeRole(Rolsystem newRole){
+public void changeRole(RolSystem newRole){
     this.rolsystem = newRole;
 }
  //getters
-    public Rolsystem getRolesystem() {
+    public RolSystem getRolesystem() {
         return rolsystem;
     }
     public EstatUser getEstatUser() {
